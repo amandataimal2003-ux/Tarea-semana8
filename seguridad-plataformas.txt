@@ -1,0 +1,5 @@
+1. No exponer datos personales de los usuarios de la comunidad.
+2. Proteger las credenciales mediante el uso de contraseñas fuertes y únicas.
+3. Usar conexiones seguras con protocolos HTTPS y certificados SSL.
+4. Registrar los accesos y mantener un historial de auditoría de la plataforma.
+5. Limitar el acceso a información sensible solo a los administradores autorizados.

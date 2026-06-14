@@ -1,0 +1,13 @@
+La seguridad digital es un pilar fundamental para proteger las plataformas 
+tecnológicas que sustentan a las comunidades y los procesos participativos 
+en el territorio. Cuando un colectivo u organización social decide digitalizar
+sus herramientas de comunicación o gestión, se vuelve responsable de salvaguardar
+la confianza de sus miembros y la integridad de sus datos. Un ataque informático
+o la filtración de información sensible no solo ponen en riesgo los datos técnicos 
+de la infraestructura, sino que vulneran directamente la privacidad y la seguridad 
+física de los líderes comunitarios involucrados. Además, la pérdida de información crucial
+puede paralizar por completo los procesos de toma de decisiones y fracturar el tejido social 
+construido con tanto esfuerzo. Por lo tanto, implementar prácticas rigurosas como el cifrado de datos,
+el control estricto de accesos y la educación digital comunitaria no es un lujo técnico, sino un acto
+de cuidado colectivo indispensable para garantizar la autonomía, la permanencia y la sostenibilidad
+de los procesos organizativos en el entorno digital.
